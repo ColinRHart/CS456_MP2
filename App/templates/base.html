@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Secure Notes</title>
+<style>body{font-family:sans-serif;max-width:700px;margin:2em auto}form.inline{display:inline}table{border-collapse:collapse}td,th{border:1px solid #ccc;padding:4px 8px}.err{color:#b00}</style>
+</head>
+<body>
+{% if g.user %}
+<p>Logged in as <b>{{ g.user.username }}</b> ({{ g.user.role }})
+<form class="inline" method="post" action="/logout"><button>Log out</button></form></p>
+{% endif %}
+{% block content %}{% endblock %}
+</body>
+</html>

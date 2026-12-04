@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Note #{{ note.id }}</h1>
+<p>{{ note.content }}</p>
+<form method="post" action="/notes/{{ note.id }}/update">
+  <input name="content" value="{{ note.content }}" required> <button>Update</button>
+</form>
+<form method="post" action="/notes/{{ note.id }}/delete"><button>Delete</button></form>
+<p><a href="/user_dashboard">Back</a></p>
+{% endblock %}

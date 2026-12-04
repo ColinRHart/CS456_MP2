@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>My Notes</h1>
+<ul>
+{% for n in notes %}
+  <li><a href="/notes/{{ n.id }}">Note #{{ n.id }}</a>: {{ n.content }}</li>
+{% else %}
+  <li>No notes yet.</li>
+{% endfor %}
+</ul>
+<form method="post" action="/notes">
+  <input name="content" placeholder="New note" required> <button>Add</button>
+</form>
+{% endblock %}
