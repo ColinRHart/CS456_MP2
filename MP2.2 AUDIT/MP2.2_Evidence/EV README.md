@@ -25,3 +25,5 @@
 15. **13_SR6_Admin_Delete_403.webp** - User2 attempts to delete note #1 using an administrator-only function and receives 403 Forbidden.
 16. **14_SR6_Session_Revocation_403.webp** - User2 attempts to use the administrator session revocation function and receives 403 Forbidden.
 17. **15_SR4_Anonymous_GET_401.webp** - While logged out, requests to /notes, /notes/1, /admin and /api/me all return 401 Unauthorized. Only the tested GET routes were verified, not the remaining POST or invalid-token cases.
+18. **16_SR2_HttpOnly_SameSite_HiddenSessionID.png** - Shows HttpOnly is enabled, SameSite is set to strict and Session ID is not visible in URL. This indicates that SR-2 was successfully implemented.
+19. **17_SR3_New_SessionID.png** - Shows a new session ID was generated and previous session ID was not reused which indicates that SR-3 was successfully implemented.
