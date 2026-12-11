@@ -1,0 +1,35 @@
+Sending 30 wrong passwords for user1...
+  attempt  1: 401
+  attempt  2: 401
+  attempt  3: 401
+  attempt  4: 401
+  attempt  5: 401
+  attempt  6: 401
+  attempt  7: 401
+  attempt  8: 401
+  attempt  9: 401
+  attempt 10: 401
+  attempt 11: 401
+  attempt 12: 401
+  attempt 13: 401
+  attempt 14: 401
+  attempt 15: 401
+  attempt 16: 401
+  attempt 17: 401
+  attempt 18: 401
+  attempt 19: 401
+  attempt 20: 401
+  attempt 21: 401
+  attempt 22: 401
+  attempt 23: 401
+  attempt 24: 401
+  attempt 25: 401
+  attempt 26: 401
+  attempt 27: 401
+  attempt 28: 401
+  attempt 29: 401
+  attempt 30: 401
+
+Correct password after 30 failures: 303 (redirect to /notes)
+
+RESULT: NO rate limiting - every attempt was accepted and the correct login still worked
